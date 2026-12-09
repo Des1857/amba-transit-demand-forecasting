@@ -1,0 +1,111 @@
+{
+  "rolling_cv": [
+    {
+      "Modo": "COLECTIVO",
+      "Modelo": "HistGradientBoosting",
+      "CV_MAE_Prom": 518738.0,
+      "CV_WAPE_%": 8.06,
+      "CV_sMAPE_%": 9.56
+    },
+    {
+      "Modo": "COLECTIVO",
+      "Modelo": "LightGBM",
+      "CV_MAE_Prom": 541881.0,
+      "CV_WAPE_%": 8.45,
+      "CV_sMAPE_%": 9.87
+    },
+    {
+      "Modo": "TREN",
+      "Modelo": "HistGradientBoosting",
+      "CV_MAE_Prom": 68452.0,
+      "CV_WAPE_%": 9.52,
+      "CV_sMAPE_%": 12.35
+    },
+    {
+      "Modo": "TREN",
+      "Modelo": "LightGBM",
+      "CV_MAE_Prom": 73370.0,
+      "CV_WAPE_%": 10.23,
+      "CV_sMAPE_%": 12.88
+    },
+    {
+      "Modo": "SUBTE",
+      "Modelo": "HistGradientBoosting",
+      "CV_MAE_Prom": 29824.0,
+      "CV_WAPE_%": 8.74,
+      "CV_sMAPE_%": 10.62
+    },
+    {
+      "Modo": "SUBTE",
+      "Modelo": "LightGBM",
+      "CV_MAE_Prom": 31042.0,
+      "CV_WAPE_%": 9.05,
+      "CV_sMAPE_%": 10.94
+    }
+  ],
+  "test_out_of_time": [
+    {
+      "Modo": "COLECTIVO",
+      "Modelo": "HistGradientBoosting (v2)",
+      "MAE": 528373.0,
+      "WAPE_%": 8.16,
+      "sMAPE_%": 9.17
+    },
+    {
+      "Modo": "COLECTIVO",
+      "Modelo": "LightGBM",
+      "MAE": 545327.0,
+      "WAPE_%": 8.42,
+      "sMAPE_%": 9.36
+    },
+    {
+      "Modo": "COLECTIVO",
+      "Modelo": "SARIMAX (s=7)",
+      "MAE": 629807.0,
+      "WAPE_%": 9.73,
+      "sMAPE_%": 10.29
+    },
+    {
+      "Modo": "TREN",
+      "Modelo": "HistGradientBoosting (v2)",
+      "MAE": 62427.0,
+      "WAPE_%": 8.74,
+      "sMAPE_%": 10.81
+    },
+    {
+      "Modo": "TREN",
+      "Modelo": "LightGBM",
+      "MAE": 59159.0,
+      "WAPE_%": 8.29,
+      "sMAPE_%": 10.03
+    },
+    {
+      "Modo": "TREN",
+      "Modelo": "SARIMAX (s=7)",
+      "MAE": 54524.0,
+      "WAPE_%": 7.64,
+      "sMAPE_%": 10.07
+    },
+    {
+      "Modo": "SUBTE",
+      "Modelo": "HistGradientBoosting (v2)",
+      "MAE": 37294.0,
+      "WAPE_%": 10.23,
+      "sMAPE_%": 14.19
+    },
+    {
+      "Modo": "SUBTE",
+      "Modelo": "LightGBM",
+      "MAE": 40559.0,
+      "WAPE_%": 11.12,
+      "sMAPE_%": 15.0
+    },
+    {
+      "Modo": "SUBTE",
+      "Modelo": "SARIMAX (s=7)",
+      "MAE": 42112.0,
+      "WAPE_%": 11.55,
+      "sMAPE_%": 16.44
+    }
+  ]
+}
