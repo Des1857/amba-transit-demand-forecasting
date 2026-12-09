@@ -1,0 +1,65 @@
+[
+  {
+    "Modo": "COLECTIVO",
+    "Modelo": "Baseline (lag_7)",
+    "MAE": 933929.0,
+    "RMSE": 1690930.0,
+    "MAPE_%": 19.17
+  },
+  {
+    "Modo": "COLECTIVO",
+    "Modelo": "Ridge Regression",
+    "MAE": 501737.0,
+    "RMSE": 861015.0,
+    "MAPE_%": 10.77
+  },
+  {
+    "Modo": "COLECTIVO",
+    "Modelo": "HistGradientBoosting",
+    "MAE": 524675.0,
+    "RMSE": 857061.0,
+    "MAPE_%": 10.47
+  },
+  {
+    "Modo": "TREN",
+    "Modelo": "Baseline (lag_7)",
+    "MAE": 100559.0,
+    "RMSE": 197076.0,
+    "MAPE_%": 27.02
+  },
+  {
+    "Modo": "TREN",
+    "Modelo": "Ridge Regression",
+    "MAE": 54897.0,
+    "RMSE": 94368.0,
+    "MAPE_%": 15.88
+  },
+  {
+    "Modo": "TREN",
+    "Modelo": "HistGradientBoosting",
+    "MAE": 61260.0,
+    "RMSE": 100885.0,
+    "MAPE_%": 14.72
+  },
+  {
+    "Modo": "SUBTE",
+    "Modelo": "Baseline (lag_7)",
+    "MAE": 69454.0,
+    "RMSE": 135359.0,
+    "MAPE_%": 42.36
+  },
+  {
+    "Modo": "SUBTE",
+    "Modelo": "Ridge Regression",
+    "MAE": 44490.0,
+    "RMSE": 84187.0,
+    "MAPE_%": 34.28
+  },
+  {
+    "Modo": "SUBTE",
+    "Modelo": "HistGradientBoosting",
+    "MAE": 37204.0,
+    "RMSE": 80508.0,
+    "MAPE_%": 31.18
+  }
+]

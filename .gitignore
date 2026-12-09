@@ -1,6 +1,7 @@
 # Datos pesados y base SQLite (se regeneran corriendo src/)
 data/raw/*.csv
 data/processed/*.db
+models/*.joblib
 
 # Entorno y caché de Python / Jupyter
 __pycache__/
