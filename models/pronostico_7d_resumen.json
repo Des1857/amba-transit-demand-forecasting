@@ -1,0 +1,17 @@
+[
+  {
+    "Modo": "COLECTIVO",
+    "WAPE_Recursivo_7d_%": 5.3,
+    "Cobertura_Banda_P10_P90_%": 71.4
+  },
+  {
+    "Modo": "TREN",
+    "WAPE_Recursivo_7d_%": 3.69,
+    "Cobertura_Banda_P10_P90_%": 100.0
+  },
+  {
+    "Modo": "SUBTE",
+    "WAPE_Recursivo_7d_%": 8.14,
+    "Cobertura_Banda_P10_P90_%": 71.4
+  }
+]
